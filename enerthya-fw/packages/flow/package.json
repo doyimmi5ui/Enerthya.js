@@ -1,0 +1,1 @@
+{ "name": "@enerthya/flow", "version": "1.0.0", "description": "Text-based conversation flows. No discord.js.", "main": "src/index.js", "author": "Enerthya", "license": "MIT", "engines": { "node": ">=18.0.0" } }

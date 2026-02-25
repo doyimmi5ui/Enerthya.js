@@ -1,0 +1,9 @@
+{
+  "name": "@enerthya/components",
+  "version": "1.0.0",
+  "description": "Build Discord embeds, buttons, selects as raw JSON. Zero dependencies.",
+  "main": "src/index.js",
+  "author": "Enerthya",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" }
+}

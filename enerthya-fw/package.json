@@ -1,0 +1,6 @@
+{
+  "name": "enerthya",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "description": "Discord framework built from scratch — zero discord.js dependency"
+}
